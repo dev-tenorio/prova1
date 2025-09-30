@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="html.ico.jpeg" type="image/x-icon"> <!-- coloquei um favicon de decoração, amou? -->
+    <title>Portfólio do Aluno</title>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Antonio Tenorio</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Seção Home -->
+        <section id="home">
+            <h2>Bem-vindo ao meu portfólio</h2>
+            <p>Opa! Meu nome é Antonio tenorio, e este é o meu portfólio pessoal, onde apresento meus projetos, habilidades e informações de contato.</p>
+            <img src="portfolio" alt="Imagem representativa do Home">
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>Sou <strong>Antonio Tenorio</strong>, estudante de <em>Sistemas</em> e estou tentando aturar programação. Busco sempre aprender <span>diferentes linguagens</span> e melhorar minhas habilidades.</p>
+            <img src="eu.png" alt="Foto de Antony">
+        </section>
+
+        <!-- Seção Projetos -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+
+            <article>
+                <h3>Projeto 1: Calculadora</h3>
+                <p>Nazaré calculando mentalmente.</p>
+                <a href="https://github.com/antony/calculadora" target="_blank">Ver repositório</a>
+                <img src="nazare.png" alt="Imagem do projeto 1">
+            </article>
+
+            <article>
+                <h3>Projeto 2: Website para estudar html e css</h3>
+                <p>Um site desenvolvido para aprender conceitos de HTML semântico e css.</p>
+                <a href="https://github.com/antony/website" target="_blank">Ver repositório</a>
+                <img src="html-meme" alt="Imagem do projeto 2">
+            </article>
+
+        </section>
+
+        <!-- Seção Habilidades -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <h3>Objetivos de carreira:</h3>
+            <ol>
+                <li>Desenvolvedor Front-end</li>
+                <li>Aprender novas linguagens de programação</li>
+                <li>Participar de projetos</li>
+            </ol>
+
+            <h3>Tecnologias que conheço ou desejo aprender:</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python (talvez)</li>
+                <li>...</li>
+            </ul>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato">
+            <h2>Contato</h2>
+            <form action="#" method="post">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <p>Motivo do contato:</p>
+                <input type="radio" id="projeto" name="motivo" value="projeto" required>
+                <label for="projeto">Projeto</label><br>
+                <input type="radio" id="duvida" name="motivo" value="duvida">
+                <label for="duvida">Dúvida</label><br>
+                <input type="radio" id="outro" name="motivo" value="outro">
+                <label for="outro">Outro</label><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" required></textarea><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Antonio Tenorio | Sistemas de informação</p>
+    </footer>
+
+</body>
+</html>
